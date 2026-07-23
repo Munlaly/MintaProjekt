@@ -1,4 +1,4 @@
-package edu.uhub.suma.backend.jdbc;
+package edu.uhub.suma.backend.repository.jdbc;
 
 import edu.uhub.suma.backend.model.User;
 import edu.uhub.suma.backend.repository.UserRepository;

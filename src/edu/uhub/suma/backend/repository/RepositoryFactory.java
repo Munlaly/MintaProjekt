@@ -1,7 +1,6 @@
 package edu.uhub.suma.backend.repository;
 
-import edu.uhub.suma.backend.jdbc.JDBCRepositoryFactory;
-import edu.uhub.suma.backend.repository.memory.MemoryRepositoryFactory;
+import edu.uhub.suma.backend.repository.jdbc.JDBCRepositoryFactory;
 
 public abstract class RepositoryFactory {
     private static RepositoryFactory instance;

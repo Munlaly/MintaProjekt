@@ -1,4 +1,4 @@
-import edu.uhub.suma.backend.jdbc.JDBCRepositoryFactory;
+import edu.uhub.suma.backend.repository.jdbc.JDBCRepositoryFactory;
 import edu.uhub.suma.backend.model.User;
 import edu.uhub.suma.backend.repository.RepositoryFactory;
 import edu.uhub.suma.backend.repository.UserRepository;

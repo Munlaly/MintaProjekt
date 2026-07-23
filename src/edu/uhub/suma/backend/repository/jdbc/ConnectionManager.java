@@ -1,4 +1,4 @@
-package edu.uhub.suma.backend.jdbc;
+package edu.uhub.suma.backend.repository.jdbc;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
